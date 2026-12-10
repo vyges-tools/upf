@@ -16,10 +16,10 @@ serde_json = "1"
 vyges-events = { git = "https://github.com/vyges-tools/events", branch = "main", default-features = false }
 # The design database. Optional so the writer can be built and tested without it; ON by default so
 # a plain `cargo test` covers the database read too.
-vyges-opendb = { git = "https://github.com/vyges-tools/opendb.git", branch = "main", optional = true, features = ["gen-write"] }
+vyges-opendb = { git = "https://github.com/vyges-tools/opendb.git", branch = "repin-b6cfa691", optional = true, features = ["gen-write"] }
 # Liberty, for cell insertion: which cells are inverters, cell areas, the isolation pin flags and
 # the output function trees. The timer's reader, because it reads these as the reference does.
-vyges-sta = { git = "https://github.com/vyges-tools/sta.git", branch = "main" }
+vyges-sta = { git = "https://github.com/vyges-tools/sta.git", branch = "repin-b6cfa691" }
 
 # The binary's allocator on Linux: the TCMalloc the reference links for all of its code (BUILD.bazel
 # `malloc = @tcmalloc`), at its version. The crate is empty elsewhere, where the reference keeps the

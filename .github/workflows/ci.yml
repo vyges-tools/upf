@@ -38,17 +38,14 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/opendb
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-opendb
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/opendb-lib
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-opendb-lib
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/sta
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-sta
       - uses: dtolnay/rust-toolchain@1.100.0
       - name: Test
@@ -67,17 +64,14 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/opendb
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-opendb
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/opendb-lib
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-opendb-lib
       - uses: actions/checkout@v7
         with:
           repository: vyges-tools/sta
-          ref: repin-b6cfa691  # repin branch; back to the default at the merge
           path: vyges-tools-sta
 
       - name: Toolchain
